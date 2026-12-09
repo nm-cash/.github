@@ -1,6 +1,6 @@
 # `.github` — Configuración global y donaciones (Borrador inerte)
 
-> **Estado actual: INERTE (repositorio privado + enlaces comentados)**
+> **Estado actual: INERTE (repositorio privado)**
 >
 > En GitHub, los archivos comunitarios por defecto dentro de un repositorio `.github` **solo aplican a tus repositorios públicos cuando este repo es público**. Mientras siga **privado**, no tiene ningún efecto sobre tus publicaciones.
 
@@ -10,7 +10,7 @@
 
 | Ruta | Propósito |
 | --- | --- |
-| [`FUNDING.yml`](./FUNDING.yml) | Configura el botón nativo **Sponsor** en todos tus repos públicos (actualmente todo comentado). |
+| [`FUNDING.yml`](./FUNDING.yml) | Configura el botón nativo **Sponsor** en todos tus repos públicos (ya cargado con Cafecito y Ko-fi; inerte mientras el repo siga privado). |
 | [`templates/DONATE_SNIPPET.md`](./templates/DONATE_SNIPPET.md) | Bloques Markdown listos para pegar en tu README de perfil (`nm-cash/nm-cash`) o en cada repo (versión español e inglés). |
 | [`assets/`](./assets/) | Carpeta pensada para guardar tu imagen de QR de MercadoPago (`mp-qr.png`) y reutilizarla desde cualquier repo. |
 
@@ -19,16 +19,16 @@
 ## Checklist para activarlo cuando abras tus cuentas
 
 ### 1. Abrir y configurar las cuentas
-- [ ] **Cafecito (ARS / MercadoPago):** crear cuenta en [cafecito.app](https://cafecito.app) y vincular MercadoPago.
+- [x] **Cafecito (ARS / MercadoPago):** [cafecito.app/skyd1v3](https://cafecito.app/skyd1v3)
 - [ ] **MercadoPago QR / Alias (opcional):** descargar tu QR desde la app de MercadoPago y guardarlo en `assets/mp-qr.png`. *(Recordá que un QR/Alias personal muestra tu nombre completo y CUIL/CUIT al transferir).*
-- [ ] **Ko-fi (USD / Internacional):** crear cuenta en [ko-fi.com](https://ko-fi.com) y vincular tu cuenta de PayPal.
-- [ ] **PayPal (USD / Internacional):** configurar tu link en [paypal.me](https://www.paypal.com/paypalme/).
+- [x] **Ko-fi (USD / Internacional):** [ko-fi.com/skyd1v3](https://ko-fi.com/skyd1v3)
+- [ ] **PayPal directo (opcional):** configurar tu link en [paypal.me](https://www.paypal.com/paypalme/).
 - [ ] **GitHub Sponsors (USD / Internacional, opcional):** solicitar alta en [github.com/sponsors](https://github.com/sponsors) (requiere formulario W-8BEN y cuenta bancaria mediante Stripe Connect).
 - [ ] **Cripto (opcional):** definir dirección(es) pública(s) si querés aceptar USDC/USDT/BTC.
 
-### 2. Reemplazar los placeholders
-- [ ] Editar [`FUNDING.yml`](./FUNDING.yml): descomentar las plataformas elegidas y reemplazar `TU_USUARIO_*`.
-- [ ] Editar [`templates/DONATE_SNIPPET.md`](./templates/DONATE_SNIPPET.md): reemplazar `TU_USUARIO_*`, `TU.ALIAS.MP` y quitar los medios que no uses.
+### 2. Ajustes finales (opcionales)
+- [x] [`FUNDING.yml`](./FUNDING.yml) actualizado con `ko_fi: skyd1v3` y `https://cafecito.app/skyd1v3`.
+- [ ] Revisar [`templates/DONATE_SNIPPET.md`](./templates/DONATE_SNIPPET.md): completar o quitar los medios opcionales (`TU.ALIAS.MP`, `TU_LINK_MP`, PayPal directo, cripto).
 - [ ] Subir `assets/mp-qr.png` (si decidís mostrar el QR de MercadoPago).
 
 ### 3. Publicar (pasar de inerte a activo)

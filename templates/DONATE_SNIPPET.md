@@ -15,7 +15,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 
 ### Desde Argentina (ARS)
 
-[![Invitame un café en cafecito.app](https://cdn.cafecito.app/imgs/buttons/button_1.svg)](https://cafecito.app/TU_USUARIO_CAFECITO)
+[![Invitame un café en cafecito.app](https://cdn.cafecito.app/imgs/buttons/button_1.svg)](https://cafecito.app/skyd1v3)
 
 <details>
 <summary>O doná directo por MercadoPago (QR / Alias)</summary>
@@ -32,7 +32,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 ### Desde el exterior (USD / Cripto)
 
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Apoyar-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/nm-cash)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Invitame%20un%20caf%C3%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/TU_USUARIO_KOFI)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Invitame%20un%20caf%C3%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/skyd1v3)
 [![PayPal](https://img.shields.io/badge/PayPal-Donar-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/TU_USUARIO_PAYPAL)
 
 <details>
@@ -54,7 +54,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 If you found this project useful and would like to support its development:
 
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/nm-cash)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/TU_USUARIO_KOFI)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/skyd1v3)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/TU_USUARIO_PAYPAL)
 
 <details>
@@ -62,7 +62,7 @@ If you found this project useful and would like to support its development:
 
 <br>
 
-[![Invitame un café en cafecito.app](https://cdn.cafecito.app/imgs/buttons/button_1.svg)](https://cafecito.app/TU_USUARIO_CAFECITO)
+[![Invitame un café en cafecito.app](https://cdn.cafecito.app/imgs/buttons/button_1.svg)](https://cafecito.app/skyd1v3)
 
 <br>
 
