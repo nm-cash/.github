@@ -1,13 +1,8 @@
 # ==============================================================================
-# GitHub Sponsors & Donaciones — Configuración global
+# GitHub Sponsors & Donaciones — Configuración global (`nm-cash/.github`)
 # ==============================================================================
-# Mientras este repositorio `.github` sea PRIVADO, GitHub ignora este archivo
-# y NO muestra ningún botón de "Sponsor" en tus repositorios públicos.
-#
-# Cuando quieras activarlo:
-#   1. (Opcional) Descomentá y completá plataformas adicionales abajo.
-#   2. Cambiá la visibilidad de este repo (`nm-cash/.github`) a PÚBLICO.
-#   3. Verificá que en tus repos esté activado: Settings → Features → Sponsorships.
+# Aplica por defecto a todos los repositorios públicos de @nm-cash que no
+# definan su propio `.github/FUNDING.yml`.
 #
 # Referencia: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
 # ==============================================================================
