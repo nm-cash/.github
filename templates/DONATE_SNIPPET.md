@@ -2,7 +2,7 @@
 
 Reemplazá los placeholders (`TU_USUARIO_*`, `TU.ALIAS.MP`, `TU_WALLET_*`) y copiá la versión que prefieras (Español o Inglés) al `README.md` de tu perfil o de tus repositorios.
 
-> **Nota sobre la imagen del QR:** el enlace `https://raw.githubusercontent.com/nm-cash/.github/main/assets/mp-qr.png` solo será visible públicamente cuando subas `assets/mp-qr.png` **y** pases este repositorio `.github` a **público**.
+> **Nota sobre la imagen del QR:** el enlace `https://raw.githubusercontent.com/skyd1v3/.github/main/assets/mp-qr.png` solo será visible públicamente cuando subas `assets/mp-qr.png` **y** pases este repositorio `.github` a **público**.
 
 ---
 
@@ -22,7 +22,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 
 <br>
 
-<img src="https://raw.githubusercontent.com/nm-cash/.github/main/assets/mp-qr.png" alt="QR MercadoPago" width="220" />
+<img src="https://raw.githubusercontent.com/skyd1v3/.github/main/assets/mp-qr.png" alt="QR MercadoPago" width="220" />
 
 - **Alias:** `TU.ALIAS.MP`
 - **Link de pago:** [MercadoPago](https://link.mercadopago.com.ar/TU_LINK_MP)
@@ -31,7 +31,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 
 ### Desde el exterior (USD / Cripto)
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Apoyar-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/nm-cash)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Apoyar-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/skyd1v3)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Invitame%20un%20caf%C3%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/skyd1v3)
 [![PayPal](https://img.shields.io/badge/PayPal-Donar-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/TU_USUARIO_PAYPAL)
 
@@ -53,7 +53,7 @@ Si este proyecto te resultó útil y querés colaborar con su mantenimiento:
 
 If you found this project useful and would like to support its development:
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/nm-cash)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/skyd1v3)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/skyd1v3)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/TU_USUARIO_PAYPAL)
 
@@ -66,7 +66,7 @@ If you found this project useful and would like to support its development:
 
 <br>
 
-<img src="https://raw.githubusercontent.com/nm-cash/.github/main/assets/mp-qr.png" alt="MercadoPago QR" width="220" />
+<img src="https://raw.githubusercontent.com/skyd1v3/.github/main/assets/mp-qr.png" alt="MercadoPago QR" width="220" />
 
 - **Alias:** `TU.ALIAS.MP`
 - **MercadoPago link:** [Donate via MercadoPago](https://link.mercadopago.com.ar/TU_LINK_MP)

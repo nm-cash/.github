@@ -1,6 +1,6 @@
 # `.github` — Default Community Health & Funding Configuration
 
-This repository holds account-wide default community health and funding configuration for [@nm-cash](https://github.com/nm-cash) (`Skyd1v3`).
+This repository holds account-wide default community health and funding configuration for [@skyd1v3](https://github.com/skyd1v3) (`Skyd1v3`).
 
 ## Support
 

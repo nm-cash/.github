@@ -1,7 +1,7 @@
 # ==============================================================================
-# GitHub Sponsors & Donaciones — Configuración global (`nm-cash/.github`)
+# GitHub Sponsors & Donaciones — Configuración global (`skyd1v3/.github`)
 # ==============================================================================
-# Aplica por defecto a todos los repositorios públicos de @nm-cash que no
+# Aplica por defecto a todos los repositorios públicos de @skyd1v3 que no
 # definan su propio `.github/FUNDING.yml`.
 #
 # Referencia: https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
@@ -13,7 +13,7 @@
 ko_fi: skyd1v3
 
 # GitHub Sponsors (descomentar cuando actives https://github.com/sponsors)
-# github: [nm-cash]
+# github: [skyd1v3]
 
 # Otras plataformas nativas de GitHub (opcionales):
 # patreon: TU_USUARIO_PATREON
